@@ -1,0 +1,12 @@
+{
+  "ReceivedTime": "2026-03-07T19:40:31.9944406Z",
+  "SavedTime": "2026-03-07T19:40:34.2097767Z",
+  "JunctionId": 3,
+  "Roads": [
+    {
+      "RoadId": 10,
+      "CongestionScore": 80,
+      "Ambulance": false
+    }
+  ]
+}
